@@ -1,0 +1,4 @@
+.cloudflare/
+.cursor/
+.wrangler/
+.DS_Store
