@@ -125,8 +125,7 @@ button{font:inherit;cursor:pointer}
 
 <!-- 01 -->
 <section class="sec" id="s1" data-i="0"><div class="wrap">
-  <div class="sec-head"><p class="num">01</p><p class="kind">Brouillon</p><h2>Le contrat</h2><p class="sub">Version de travail pour la négociation. Un PDF à signer suivra.</p></div>
-  <div class="doc" data-doc="0"></div>
+  <div class="sec-head"><p class="num">01</p><p class="kind">Brouillon</p><h2>Le contrat</h2><p class="sub">Brouillon de travail en cours. Nous partagerons une version définitive.</p></div>
   <div class="tools" data-tools="0"></div>
   <div class="next-row"></div>
 </div></section>
@@ -277,15 +276,6 @@ function src(d){ return d.type === 'gdoc' ? d.file : encodeURI(d.file); }
 async function load(box,i){
   const d = DOCS[i], rec = store[i] = {pdf:null};
   const tools = document.querySelector('[data-tools="'+i+'"]');
-  if(d.type === 'gdoc'){
-    rec.gdoc = true;
-    box.innerHTML =
-      '<div class="pages has-frame"><div class="sheet frame"><iframe title="'+d.label+'" src="'+d.preview+'" loading="lazy"></iframe></div></div>'+
-      '<div class="fade"><button class="read" type="button" aria-haspopup="dialog">Lire en grand<small> · brouillon</small></button></div>';
-    box.querySelector('.read').addEventListener('click',e=>openDoc(i,e.currentTarget));
-    tools.querySelector('[data-open-gdoc]').addEventListener('click',e=>{ e.preventDefault(); openDoc(i,e.currentTarget); });
-    return;
-  }
   box.innerHTML =
     '<div class="tag">Espace réservé · '+d.name+' sera affiché ici</div>'+
     '<div class="pages"></div>'+
@@ -371,12 +361,12 @@ DOCS.forEach((d,i)=>{
   const tools = document.querySelector('[data-tools="'+i+'"]');
   if(d.type === 'gdoc'){
     tools.innerHTML =
-      '<button class="btn solid" type="button" data-open-gdoc>Ouvrir dans Google Docs</button>';
-  }else{
-    tools.innerHTML =
-      '<a class="btn solid dl" href="'+src(d)+'" download="'+d.name+'">Télécharger le PDF</a>'+
-      '<a class="link open-tab" href="'+src(d)+'" target="_blank" rel="noopener">Ouvrir dans un nouvel onglet</a>';
+      '<a class="btn solid" href="'+d.file+'" target="_blank" rel="noopener">Ouvrir dans Google Docs</a>';
+    return;
   }
+  tools.innerHTML =
+    '<a class="btn solid dl" href="'+src(d)+'" download="'+d.name+'">Télécharger le PDF</a>'+
+    '<a class="link open-tab" href="'+src(d)+'" target="_blank" rel="noopener">Ouvrir dans un nouvel onglet</a>';
   load(document.querySelector('[data-doc="'+i+'"]'),i);
 });
 </script>
