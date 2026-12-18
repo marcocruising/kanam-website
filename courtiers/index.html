@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanam · Plateforme pour cabinets courtiers</title>
+<meta name="description" content="Plateforme Kanam pour cabinets courtiers : accord de confidentialité, conditions, tarifs, aperçu du produit et accès de test.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FCFBF8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=DM+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#FCFBF8;--ink:#14352C;--accent:#B65F35;--mute:#5A6B64;--soft:#4E5F58;--line:#DCE1DC;--well:#F1F0EA;--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6}
+a{color:var(--ink)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:sticky;top:0;z-index:20;background:rgba(252,251,248,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1100px;margin:0 auto;padding:0 20px;height:58px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mark{font-family:var(--serif);font-weight:300;font-size:26px;text-decoration:none;letter-spacing:-.01em}
+.mark b{font-weight:300}.mark i{color:var(--accent);font-style:normal}
+.steps{display:flex;align-items:center;gap:4px}
+.steps a{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;font-size:14px;font-weight:500;text-decoration:none;color:var(--mute);transition:background .25s,color .25s}
+.steps a.on{background:var(--ink);color:var(--bg)}
+@media(min-width:760px){.bar-in{padding:0 40px}}
+</style>
+<header class="bar">
+  <div class="bar-in">
+    <a class="mark" href="#top" aria-label="Kanam, retour en haut"><b>kanam<i>.</i></b></a>
+    <nav class="steps" aria-label="Sections"></nav>
+  </div>
+</header>
+
+<style>
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.hero{padding-top:72px;padding-bottom:56px}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 20px}
+.hero h1{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(42px,11vw,92px);line-height:1.05;letter-spacing:-.025em;max-width:900px}
+.hero h1 em{color:var(--accent)}
+.hero p.lede{margin:28px 0 0;font-size:19px;color:var(--soft);max-width:540px}
+.go{display:inline-flex;align-items:center;gap:10px;margin-top:34px;min-height:52px;padding:0 26px;border-radius:99px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500}
+@media(min-width:760px){.wrap{padding-left:40px;padding-right:40px}.hero{padding-top:120px;padding-bottom:88px}}
+</style>
+<main id="top">
+<section class="wrap hero">
+  <p class="eyebrow" id="prepared">Pour les cabinets courtiers</p>
+  <h1>Plateforme pour <em>cabinets courtiers.</em></h1>
+  <p class="lede">Accord de confidentialité, conditions, tarifs, aperçu du produit, puis un accès pour le tester.</p>
+  <a class="go" href="#s1">Commencer par l’accord de confidentialité <span aria-hidden="true">↓</span></a>
+</section>
+
+<style>
+.sec{border-top:1px solid var(--line);padding:56px 0 64px}
+.sec-head{display:grid;gap:6px;margin-bottom:28px}
+.num{font-family:var(--serif);font-style:italic;font-weight:300;font-size:22px;color:var(--accent);margin:0}
+.sec h2{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(36px,9vw,64px);line-height:1.08;letter-spacing:-.02em}
+.sec .sub{margin:10px 0 0;color:var(--soft);max-width:520px;font-size:18px}
+.kind{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 4px}
+@media(min-width:760px){.sec{padding:96px 0 104px}.sec-head{margin-bottom:44px}}
+
+.doc{max-width:860px;margin:0 auto;background:var(--well);border-radius:22px;padding:10px;position:relative}
+.pages{display:grid;gap:10px;overflow:hidden;border-radius:14px;max-height:min(74svh,620px)}
+.pages.has-frame{max-height:none}
+.sheet{position:relative;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(20,53,44,.08),0 8px 24px -12px rgba(20,53,44,.18);overflow:hidden;width:100%}
+.sheet canvas{display:block;width:100%;height:100%}
+.sheet.frame{height:min(68svh,560px)}
+.sheet.frame iframe,.ov-frame iframe{display:block;width:100%;height:100%;border:0;background:#fff}
+.sheet.ph{padding:9% 9%}
+.sheet.ph .t{height:16px;width:46%;background:#E9D6CB;border-radius:4px;margin-bottom:26px}
+.sheet.ph .l{height:9px;border-radius:4px;background:#ECEFEC;margin-bottom:13px}
+.fade{position:absolute;left:10px;right:10px;bottom:10px;height:42%;border-radius:0 0 14px 14px;background:linear-gradient(to bottom,rgba(241,240,234,0),rgba(241,240,234,.94) 62%,var(--well));display:flex;align-items:flex-end;justify-content:center;padding-bottom:22px;pointer-events:none}
+.read{pointer-events:auto;min-height:50px;padding:0 24px;border-radius:99px;border:none;background:var(--ink);color:var(--bg);font-weight:500;box-shadow:0 8px 24px -10px rgba(20,53,44,.5)}
+.read small{opacity:.7;font-weight:400;margin-left:6px}
+
+.ov{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;background:var(--well)}
+.ov[hidden]{display:none}
+.ov-bar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px 10px 20px;padding-top:max(10px,env(safe-area-inset-top));background:var(--bg);border-bottom:1px solid var(--line)}
+.ov-bar h2{margin:0;font-family:var(--serif);font-weight:300;font-size:24px;line-height:1.15;letter-spacing:-.01em}
+.ov-bar small{display:block;font-size:13px;color:var(--mute)}
+.x{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px 0 20px;border-radius:99px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:500;font-size:16px}
+.x svg{width:16px;height:16px}
+.ov-body{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:12px 10px max(24px,env(safe-area-inset-bottom))}
+.ov-in{max-width:860px;margin:0 auto;width:100%}
+.ov-pages{display:grid;gap:10px}
+.ov.is-gdoc .ov-body{padding:0;overflow:hidden}
+.ov.is-gdoc .ov-in{max-width:none;height:100%;display:flex;flex-direction:column}
+.ov.is-gdoc .ov-note{display:block;flex:none;margin:0;padding:10px 20px;background:var(--bg);border-bottom:1px solid var(--line);text-align:left}
+.ov.is-gdoc .ov-pages{flex:1;min-height:0}
+.ov.is-gdoc .ov-end{flex:none;padding:14px 20px 18px;background:var(--bg);border-top:1px solid var(--line)}
+.ov-frame{height:100%;background:#fff}
+.ov-note{text-align:center;font-size:13px;line-height:1.4;color:var(--mute);margin:2px 0 12px}
+.ov-end{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:26px 0 8px}
+@media(min-width:760px){.ov-bar{padding-left:40px;padding-right:40px}.ov-body{padding-top:24px}}
+.tag{display:none;margin:4px 4px 12px;text-align:center;font-size:13px;line-height:1.4;color:var(--mute)}
+.doc.is-ph .tag{display:block}
+.tools{max-width:860px;margin:16px auto 0;display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:99px;border:1px solid var(--ink);background:transparent;color:var(--ink);text-decoration:none;font-weight:500;font-size:16px}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+.link{color:var(--mute);font-size:15px}
+@media(max-width:520px){.tools .btn.solid{flex:1 1 100%}}
+
+.send{max-width:860px;margin:36px auto 0;border-top:1px solid var(--line);padding-top:30px;display:grid;gap:14px}
+.send h3{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(26px,6vw,34px);line-height:1.15}
+.send p{margin:0;color:var(--soft)}
+.mail{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:99px;border:none;background:var(--ink);color:var(--bg);font-size:18px;width:100%;text-decoration:none}
+.hint{font-size:14px;color:var(--mute);min-height:22px}
+@media(min-width:560px){.mail{width:auto;justify-self:start}}
+
+.trial{max-width:860px;margin:0 auto;background:var(--ink);color:var(--bg);border-radius:22px;padding:36px 28px;display:grid;gap:18px}
+.trial h3{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(28px,6vw,40px);line-height:1.15;letter-spacing:-.02em}
+.trial p{margin:0;color:#CBD7D0;max-width:520px;font-size:18px}
+.trial .btn{border-color:var(--bg);color:var(--bg);justify-self:start}
+.trial .btn.solid{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.trial .waiting{font-size:14px;color:#A8B8B1}
+@media(min-width:760px){.trial{padding:48px 44px}}
+
+.next-row{max-width:860px;margin:44px auto 0;display:flex;justify-content:flex-end}
+.next{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 10px 0 28px;border-radius:99px;border:1px solid var(--line);text-decoration:none;font-family:var(--serif);font-weight:300;font-size:20px;background:var(--bg)}
+.next span.a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--bg);font-family:var(--sans);font-size:18px}
+@media(max-width:520px){.next-row{justify-content:stretch}.next{width:100%;justify-content:space-between}}
+</style>
+
+<!-- 01 -->
+<section class="sec" id="s1" data-i="0"><div class="wrap">
+  <div class="sec-head"><p class="num">01</p><p class="kind">Confidentialité</p><h2>Accord de confidentialité</h2><p class="sub">À lire en premier. Il encadre les échanges et l’accès aux informations commerciales.</p></div>
+  <div class="doc" data-doc="0"></div>
+  <div class="tools" data-tools="0"></div>
+  <div class="send">
+    <h3>Signé, ou une modification&nbsp;?</h3>
+    <p>Envoyez la version signée, ou toute demande de révision, à cette adresse.</p>
+    <a class="mail" data-copy href="mailto:solutions@kanam.dev" aria-label="Écrire à solutions@kanam.dev"></a>
+    <div class="hint" aria-live="polite"></div>
+  </div>
+  <div class="next-row"></div>
+</div></section>
+
+<!-- 02 -->
+<section class="sec" id="s2" data-i="1"><div class="wrap">
+  <div class="sec-head"><p class="num">02</p><p class="kind">Conditions</p><h2>Conditions de l’accord</h2><p class="sub">Les termes du partenariat, posés clairement.</p></div>
+  <div class="doc" data-doc="1"></div>
+  <div class="tools" data-tools="1"></div>
+  <div class="next-row"></div>
+</div></section>
+
+<!-- 03 -->
+<section class="sec" id="s3" data-i="2"><div class="wrap">
+  <div class="sec-head"><p class="num">03</p><p class="kind">Tarifs</p><h2>Tarifs</h2><p class="sub">Les options et les prix, pour avoir tout le contexte.</p></div>
+  <div class="doc" data-doc="2"></div>
+  <div class="tools" data-tools="2"></div>
+  <div class="next-row"></div>
+</div></section>
+
+<!-- 04 -->
+<section class="sec" id="s4" data-i="3"><div class="wrap">
+  <div class="sec-head"><p class="num">04</p><p class="kind">Plateforme</p><h2>Contenu de la plateforme</h2><p class="sub">Un aperçu de ce que couvre l’outil, pour situer le périmètre.</p></div>
+  <div class="doc" data-doc="3"></div>
+  <div class="tools" data-tools="3"></div>
+  <div class="next-row"></div>
+</div></section>
+
+<!-- 05 -->
+<section class="sec" id="s5" data-i="4"><div class="wrap">
+  <div class="sec-head"><p class="num">05</p><p class="kind">Essai</p><h2>Tester la plateforme</h2><p class="sub">Un accès pour parcourir le produit et voir le fonctionnement en situation réelle.</p></div>
+  <div class="trial" id="trial">
+    <h3>Ouvrir l’environnement de test</h3>
+    <p>Parcourez la plateforme dans un nouvel onglet. C’est l’environnement de test.</p>
+    <a class="btn solid" id="trial-btn" href="https://courtier.fly.dev/" target="_blank" rel="noopener">Ouvrir la plateforme</a>
+    <span class="waiting" id="trial-note">S’ouvre dans un nouvel onglet.</span>
+  </div>
+  <div class="next-row"></div>
+</div></section>
+</main>
+
+<style>
+.foot{border-top:1px solid var(--line);padding:56px 0 40px;background:var(--bg)}
+.foot-in{display:grid;gap:22px}
+.foot h2{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(28px,7vw,40px);line-height:1.15;max-width:560px}
+.foot small{display:block;margin-top:34px;font-size:12px;letter-spacing:.08em;color:var(--mute)}
+</style>
+<footer class="foot" id="contact"><div class="wrap foot-in">
+  <h2>Une question à tout moment&nbsp;? Nous sommes à un message près.</h2>
+  <div><a class="mail" data-copy href="mailto:solutions@kanam.dev" aria-label="Écrire à solutions@kanam.dev"></a><div class="hint" aria-live="polite" style="margin-top:8px"></div></div>
+  <small>© 2026 Kanam Digital Ltd · Immatriculée en Angleterre et au Pays de Galles, n° 17619002</small>
+</div></footer>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="ov-title" hidden>
+  <div class="ov-bar">
+    <div><h2 id="ov-title"></h2><small id="ov-count"></small></div>
+    <button class="x" id="ov-x" type="button" aria-label="Fermer le document">Fermer
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+  </div>
+  <div class="ov-body" id="ov-body"><div class="ov-in">
+    <p class="ov-note" id="ov-note" hidden></p>
+    <div class="ov-pages" id="ov-pages"></div>
+    <div class="ov-end"><a class="btn solid" id="ov-dl" href="#" download>Télécharger le PDF</a><button class="btn" id="ov-x2" type="button">Fermer</button></div>
+  </div></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+/* ---- À modifier --------------------------------------------------- */
+const CLIENT = '';                 // ex. 'Cabinet Dupont' affiche « Préparé pour Cabinet Dupont »
+const EMAIL  = 'solutions@kanam.dev';
+const DEMO   = 'https://courtier.fly.dev/';
+const DOCS = [
+  { file:'documents/nda.pdf',         name:'Kanam-NDA.pdf',         label:'Accord de confidentialité' },
+  { file:'documents/conditions.pdf',  name:'Kanam-Conditions.pdf',  label:'Conditions' },
+  { file:'documents/tarifs.pdf',      name:'Kanam-Tarifs.pdf',      label:'Tarifs' },
+  { file:'documents/plateforme.pdf',  name:'Kanam-Plateforme.pdf',  label:'Contenu de la plateforme' }
+];
+const NEXT = ['Conditions de l’accord','Tarifs','Contenu de la plateforme','Tester la plateforme','Nous contacter'];
+const COPY = 'Appuyez pour copier';
+const COPIED = 'Copié';
+const PAGES = n => n + (n > 1 ? ' pages' : ' page');
+/* ------------------------------------------------------------------- */
+
+if (CLIENT) document.getElementById('prepared').textContent = 'Préparé pour ' + CLIENT;
+
+const stepsEl = document.querySelector('.steps');
+const secs = [...document.querySelectorAll('.sec')];
+const stepLabels = DOCS.map(d => d.label).concat(['Tester la plateforme']);
+secs.forEach((s,i)=>{ const a=document.createElement('a'); a.href='#'+s.id; a.textContent=i+1; a.setAttribute('aria-label',stepLabels[i]); stepsEl.appendChild(a); });
+const stepLinks = [...stepsEl.children];
+const spy = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ const i=secs.indexOf(e.target); stepLinks.forEach((l,k)=>l.classList.toggle('on',k===i)); } }),{rootMargin:'-35% 0px -60% 0px'});
+secs.forEach(s=>spy.observe(s));
+
+document.querySelectorAll('.next-row').forEach((row,i)=>{
+  const target = i < secs.length - 1 ? '#s'+(i+2) : '#contact';
+  row.innerHTML = '<a class="next" href="'+target+'">Suivant · '+NEXT[i]+'<span class="a" aria-hidden="true">→</span></a>';
+});
+
+document.querySelectorAll('[data-copy]').forEach(b=>{
+  b.textContent = EMAIL;
+  if (b.tagName === 'A') b.href = 'mailto:'+EMAIL;
+  const hint = b.parentElement.querySelector('.hint') || b.nextElementSibling;
+  hint.textContent = COPY;
+  b.addEventListener('click',()=>{
+    const fb=()=>{const t=document.createElement('textarea');t.value=EMAIL;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}t.remove()};
+    try{ navigator.clipboard.writeText(EMAIL).catch(fb) }catch(e){ fb() }
+    hint.textContent=COPIED;
+    setTimeout(()=>hint.textContent=COPY,1800);
+  });
+});
+
+(function setupTrial(){
+  const btn = document.getElementById('trial-btn');
+  const note = document.getElementById('trial-note');
+  if(!DEMO) return;
+  btn.href = DEMO;
+  btn.textContent = 'Ouvrir la plateforme';
+  btn.removeAttribute('aria-disabled');
+  note.textContent = 'S’ouvre dans un nouvel onglet.';
+})();
+
+pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+const DPR = Math.min(window.devicePixelRatio||1, 2);
+const store = [];
+const $ = id => document.getElementById(id);
+const ov=$('ov'), ovBody=$('ov-body'), ovPages=$('ov-pages');
+let current=-1, pushed=false, lastOpener=null, ovIO=null;
+
+function skeleton(count){
+  const widths=[96,88,92,70,94,90,84,60,93,89,95,50], out=[];
+  for(let p=0;p<count;p++){
+    const s=document.createElement('div'); s.className='sheet ph'; s.style.aspectRatio='1/1.414';
+    let h = p===0 ? '<div class="t"></div>' : '';
+    widths.forEach((w,i)=>{ h+='<div class="l" style="width:'+(w-((i+p*3)%4)*3)+'%"></div>'; });
+    s.innerHTML=h; out.push(s);
+  }
+  return out;
+}
+
+async function drawSheet(pdf,sheet){
+  const page = await pdf.getPage(+sheet.dataset.n);
+  const base = page.getViewport({scale:1});
+  const vp = page.getViewport({scale:((sheet.clientWidth||360)/base.width)*DPR});
+  const c = document.createElement('canvas'); c.width=Math.floor(vp.width); c.height=Math.floor(vp.height);
+  await page.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;
+  sheet.appendChild(c);
+}
+
+function src(d){ return d.type === 'gdoc' ? d.file : encodeURI(d.file); }
+
+async function load(box,i){
+  const d = DOCS[i], rec = store[i] = {pdf:null};
+  const tools = document.querySelector('[data-tools="'+i+'"]');
+  if(d.type === 'gdoc'){
+    rec.gdoc = true;
+    box.innerHTML =
+      '<div class="pages has-frame"><div class="sheet frame"><iframe title="'+d.label+'" src="'+d.preview+'" loading="lazy"></iframe></div></div>'+
+      '<div class="fade"><button class="read" type="button" aria-haspopup="dialog">Lire en grand<small> · brouillon</small></button></div>';
+    box.querySelector('.read').addEventListener('click',e=>openDoc(i,e.currentTarget));
+    tools.querySelector('[data-open-gdoc]').addEventListener('click',e=>{ e.preventDefault(); openDoc(i,e.currentTarget); });
+    return;
+  }
+  box.innerHTML =
+    '<div class="tag">Espace réservé · '+d.name+' sera affiché ici</div>'+
+    '<div class="pages"></div>'+
+    '<div class="fade"><button class="read" type="button" aria-haspopup="dialog">Lire le document<small></small></button></div>';
+  const pages = box.querySelector('.pages'), read = box.querySelector('.read');
+  read.addEventListener('click',()=>openDoc(i,read));
+  try{
+    const pdf = await pdfjsLib.getDocument({ url: src(d), disableRange: true, disableStream: true }).promise;
+    rec.pdf = pdf;
+    read.querySelector('small').textContent = ' · '+PAGES(pdf.numPages);
+    const first = await pdf.getPage(1), v = first.getViewport({scale:1});
+    const s = document.createElement('div'); s.className='sheet'; s.dataset.n=1;
+    s.style.aspectRatio = v.width+'/'+v.height;
+    pages.appendChild(s); drawSheet(pdf,s);
+  }catch(err){
+    rec.ph = true;
+    box.classList.add('is-ph');
+    skeleton(2).forEach(s=>pages.appendChild(s));
+    tools.querySelectorAll('.dl,.open-tab').forEach(a=>a.setAttribute('aria-disabled','true'));
+  }
+}
+
+async function openDoc(i,opener){
+  const d = DOCS[i], rec = store[i];
+  current = i; lastOpener = opener;
+  $('ov-title').textContent = d.label;
+  const dl = $('ov-dl');
+  ovPages.innerHTML = ''; ov.hidden = false; ovBody.scrollTop = 0;
+  document.body.style.overflow = 'hidden';
+  ov.classList.toggle('is-gdoc', !!rec.gdoc);
+  try{ history.pushState({doc:i},''); pushed = true }catch(e){ pushed = false }
+  $('ov-x').focus({preventScroll:true});
+  const note = $('ov-note');
+  if(rec.gdoc){
+    $('ov-count').textContent = 'Brouillon';
+    dl.textContent = 'Ouvrir dans Google Docs';
+    dl.href = d.file; dl.removeAttribute('download');
+    dl.setAttribute('aria-disabled','false');
+    dl.target = '_blank'; dl.rel = 'noopener';
+    note.hidden = false;
+    note.textContent = 'Pour commenter ou modifier, ouvrez Google Docs.';
+    ovPages.innerHTML = '<div class="ov-frame"><iframe title="'+d.label+'" src="'+d.preview+'"></iframe></div>';
+    return;
+  }
+  $('ov-count').textContent = rec.pdf ? PAGES(rec.pdf.numPages) : 'Espace réservé';
+  dl.textContent = 'Télécharger le PDF';
+  dl.href = src(d); dl.download = d.name;
+  dl.removeAttribute('target'); dl.removeAttribute('rel');
+  dl.setAttribute('aria-disabled', rec.ph ? 'true' : 'false');
+  note.hidden = !rec.ph; note.textContent = d.name+' apparaîtra ici';
+  if(rec.ph){ skeleton(4).forEach(s=>ovPages.appendChild(s)); return; }
+  if(ovIO) ovIO.disconnect();
+  ovIO = new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting) return; ovIO.unobserve(e.target); drawSheet(rec.pdf,e.target);
+  }),{root:ovBody,rootMargin:'900px 0px'});
+  const pgs = await Promise.all(Array.from({length:rec.pdf.numPages},(_,k)=>rec.pdf.getPage(k+1)));
+  if(current!==i) return;
+  pgs.forEach((pg,k)=>{
+    const v = pg.getViewport({scale:1}), s = document.createElement('div');
+    s.className='sheet'; s.dataset.n=k+1; s.style.aspectRatio = v.width+'/'+v.height;
+    s.setAttribute('role','img'); s.setAttribute('aria-label',d.label+', page '+(k+1)+' sur '+pgs.length);
+    ovPages.appendChild(s); ovIO.observe(s);
+  });
+}
+
+function closeDoc(fromPop){
+  if(ov.hidden) return;
+  ov.hidden = true; current = -1;
+  document.body.style.overflow = '';
+  ov.classList.remove('is-gdoc');
+  if(ovIO) ovIO.disconnect();
+  ovPages.innerHTML = '';
+  const wasPushed = pushed; pushed = false;
+  if(wasPushed && !fromPop){ try{ history.back() }catch(e){} }
+  if(lastOpener) lastOpener.focus({preventScroll:true});
+}
+$('ov-x').addEventListener('click',()=>closeDoc(false));
+$('ov-x2').addEventListener('click',()=>closeDoc(false));
+addEventListener('popstate',()=>closeDoc(true));
+addEventListener('keydown',e=>{ if(e.key==='Escape') closeDoc(false); });
+
+DOCS.forEach((d,i)=>{
+  const tools = document.querySelector('[data-tools="'+i+'"]');
+  if(d.type === 'gdoc'){
+    tools.innerHTML =
+      '<button class="btn solid" type="button" data-open-gdoc>Ouvrir dans Google Docs</button>';
+  }else{
+    tools.innerHTML =
+      '<a class="btn solid dl" href="'+src(d)+'" download="'+d.name+'">Télécharger le PDF</a>'+
+      '<a class="link open-tab" href="'+src(d)+'" target="_blank" rel="noopener">Ouvrir dans un nouvel onglet</a>';
+  }
+  load(document.querySelector('[data-doc="'+i+'"]'),i);
+});
+</script>
+</body>
+</html>
