@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kanam · Documents du projet</title>
-<meta name="description" content="Documents du projet chauffeur : contrat, tarifs, fonctionnalités, préparation opérationnelle et plan marketing.">
+<title>Kanam · Chauffeur : plateforme et lancement</title>
+<meta name="description" content="Documents du projet chauffeur : contrat, tarifs, fonctionnalités, préparation opérationnelle, nom du service et plan marketing.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#FCFBF8">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -53,8 +53,8 @@ button{font:inherit;cursor:pointer}
 <main id="top">
 <section class="wrap hero">
   <p class="eyebrow" id="prepared">Vos documents de projet</p>
-  <h1>Tout pour le projet, <em>au même endroit.</em></h1>
-  <p class="lede">Cinq sections courtes. Chaque document s’ouvre ici : lisez, téléchargez, et revenez quand cela vous convient.</p>
+  <h1>Chauffeur : <em>plateforme et lancement.</em></h1>
+  <p class="lede">Documents utiles à l’accord de partenariat.</p>
   <a class="go" href="#s1">Commencer par le contrat <span aria-hidden="true">↓</span></a>
 </section>
 
@@ -69,8 +69,11 @@ button{font:inherit;cursor:pointer}
 
 .doc{max-width:860px;margin:0 auto;background:var(--well);border-radius:22px;padding:10px;position:relative}
 .pages{display:grid;gap:10px;overflow:hidden;border-radius:14px;max-height:min(74svh,620px)}
+.pages.has-frame{max-height:none}
 .sheet{position:relative;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(20,53,44,.08),0 8px 24px -12px rgba(20,53,44,.18);overflow:hidden;width:100%}
 .sheet canvas{display:block;width:100%;height:100%}
+.sheet.frame{height:min(68svh,560px)}
+.sheet.frame iframe,.ov-frame iframe{display:block;width:100%;height:100%;border:0;background:#fff}
 .sheet.ph{padding:9% 9%}
 .sheet.ph .t{height:16px;width:46%;background:#E9D6CB;border-radius:4px;margin-bottom:26px}
 .sheet.ph .l{height:9px;border-radius:4px;background:#ECEFEC;margin-bottom:13px}
@@ -86,8 +89,14 @@ button{font:inherit;cursor:pointer}
 .x{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px 0 20px;border-radius:99px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:500;font-size:16px}
 .x svg{width:16px;height:16px}
 .ov-body{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:12px 10px max(24px,env(safe-area-inset-bottom))}
-.ov-in{max-width:860px;margin:0 auto}
+.ov-in{max-width:860px;margin:0 auto;width:100%}
 .ov-pages{display:grid;gap:10px}
+.ov.is-gdoc .ov-body{padding:0;overflow:hidden}
+.ov.is-gdoc .ov-in{max-width:none;height:100%;display:flex;flex-direction:column}
+.ov.is-gdoc .ov-note{display:block;flex:none;margin:0;padding:10px 20px;background:var(--bg);border-bottom:1px solid var(--line);text-align:left}
+.ov.is-gdoc .ov-pages{flex:1;min-height:0}
+.ov.is-gdoc .ov-end{flex:none;padding:14px 20px 18px;background:var(--bg);border-top:1px solid var(--line)}
+.ov-frame{height:100%;background:#fff}
 .ov-note{text-align:center;font-size:13px;line-height:1.4;color:var(--mute);margin:2px 0 12px}
 .ov-end{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:26px 0 8px}
 @media(min-width:760px){.ov-bar{padding-left:40px;padding-right:40px}.ov-body{padding-top:24px}}
@@ -104,7 +113,7 @@ button{font:inherit;cursor:pointer}
 .send{max-width:860px;margin:36px auto 0;border-top:1px solid var(--line);padding-top:30px;display:grid;gap:14px}
 .send h3{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(26px,6vw,34px);line-height:1.15}
 .send p{margin:0;color:var(--soft)}
-.mail{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:99px;border:none;background:var(--ink);color:var(--bg);font-size:18px;width:100%}
+.mail{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:99px;border:none;background:var(--ink);color:var(--bg);font-size:18px;width:100%;text-decoration:none}
 .hint{font-size:14px;color:var(--mute);min-height:22px}
 @media(min-width:560px){.mail{width:auto;justify-self:start}}
 
@@ -116,21 +125,15 @@ button{font:inherit;cursor:pointer}
 
 <!-- 01 -->
 <section class="sec" id="s1" data-i="0"><div class="wrap">
-  <div class="sec-head"><p class="num">01</p><p class="kind">Contrat</p><h2>Le contrat</h2><p class="sub">Lisez-le ici, téléchargez-le, signez-le et renvoyez-le.</p></div>
+  <div class="sec-head"><p class="num">01</p><p class="kind">Brouillon</p><h2>Le contrat</h2><p class="sub">Version de travail pour la négociation. Un PDF à signer suivra.</p></div>
   <div class="doc" data-doc="0"></div>
   <div class="tools" data-tools="0"></div>
-  <div class="send">
-    <h3>Signé, ou un changement à apporter&nbsp;?</h3>
-    <p>Envoyez la copie signée, ou toute modification, à cette adresse.</p>
-    <button class="mail" data-copy aria-label="Copier l’adresse e-mail"></button>
-    <div class="hint" aria-live="polite"></div>
-  </div>
   <div class="next-row"></div>
 </div></section>
 
 <!-- 02 -->
 <section class="sec" id="s2" data-i="1"><div class="wrap">
-  <div class="sec-head"><p class="num">02</p><p class="kind">Tarifs</p><h2>Ce que ça coûte</h2><p class="sub">La grille tarifaire, présentée clairement.</p></div>
+  <div class="sec-head"><p class="num">02</p><p class="kind">Tarifs</p><h2>Prix de la plateforme</h2><p class="sub">Prix de départ : 5,25&nbsp;M FCFA de frais d’activation, puis 985&nbsp;k FCFA par mois.</p></div>
   <div class="doc" data-doc="1"></div>
   <div class="tools" data-tools="1"></div>
   <div class="next-row"></div>
@@ -138,7 +141,7 @@ button{font:inherit;cursor:pointer}
 
 <!-- 03 -->
 <section class="sec" id="s3" data-i="2"><div class="wrap">
-  <div class="sec-head"><p class="num">03</p><p class="kind">Fonctionnalités</p><h2>Ce que vous obtenez</h2><p class="sub">Toutes les fonctionnalités du projet, dans une seule liste.</p></div>
+  <div class="sec-head"><p class="num">03</p><p class="kind">Fonctionnalités</p><h2>Plateforme et fonctionnalités</h2><p class="sub">Lien de suivi pour les proches, modifications sensibles filtrées par l’exploitation, plusieurs répartiteurs sans collision, appli chauffeur qui tient malgré les coupures.</p></div>
   <div class="doc" data-doc="2"></div>
   <div class="tools" data-tools="2"></div>
   <div class="next-row"></div>
@@ -146,7 +149,7 @@ button{font:inherit;cursor:pointer}
 
 <!-- 04 -->
 <section class="sec" id="s4" data-i="3"><div class="wrap">
-  <div class="sec-head"><p class="num">04</p><p class="kind">Préparation opérationnelle</p><h2>Prêt pour le premier jour</h2><p class="sub">Ce que nous mettons en place ensemble pour un lancement fluide.</p></div>
+  <div class="sec-head"><p class="num">04</p><p class="kind">Préparation opérationnelle</p><h2>Préparation opérationnelle</h2><p class="sub">On accompagne votre équipe jusqu’à être opérationnelle : planning 24&nbsp;h, scénarios d’imprévus, affectation et check-lists de course.</p></div>
   <div class="doc" data-doc="3"></div>
   <div class="tools" data-tools="3"></div>
   <div class="next-row"></div>
@@ -154,9 +157,17 @@ button{font:inherit;cursor:pointer}
 
 <!-- 05 -->
 <section class="sec" id="s5" data-i="4"><div class="wrap">
-  <div class="sec-head"><p class="num">05</p><p class="kind">Plan marketing</p><h2>Faire connaître le projet</h2><p class="sub">Comment le lancement atteint vos premiers clients.</p></div>
+  <div class="sec-head"><p class="num">05</p><p class="kind">Nom du service</p><h2>Nommer le service</h2><p class="sub">Huit pistes de nom — Jom, Nova, Seva et d’autres — chacune avec sa palette et son habillage.</p></div>
   <div class="doc" data-doc="4"></div>
   <div class="tools" data-tools="4"></div>
+  <div class="next-row"></div>
+</div></section>
+
+<!-- 06 -->
+<section class="sec" id="s6" data-i="5"><div class="wrap">
+  <div class="sec-head"><p class="num">06</p><p class="kind">Lancement et marketing</p><h2>Plan de lancement et marketing</h2><p class="sub">On vise d’abord le B2B — entreprises, ambassades, dirigeants, congrès, pétrole et mines — par la vente terrain ; la pub sert les familles aisées, les touristes et la diaspora.</p></div>
+  <div class="doc" data-doc="5"></div>
+  <div class="tools" data-tools="5"></div>
   <div class="next-row"></div>
 </div></section>
 </main>
@@ -169,7 +180,7 @@ button{font:inherit;cursor:pointer}
 </style>
 <footer class="foot" id="contact"><div class="wrap foot-in">
   <h2>Une question à tout moment&nbsp;? Nous sommes à un message près.</h2>
-  <div><button class="mail" data-copy aria-label="Copier l’adresse e-mail"></button><div class="hint" aria-live="polite" style="margin-top:8px"></div></div>
+  <div><a class="mail" data-copy href="mailto:solutions@kanam.dev" aria-label="Écrire à solutions@kanam.dev"></a><div class="hint" aria-live="polite" style="margin-top:8px"></div></div>
   <small>© 2026 Kanam Digital Ltd · Immatriculée en Angleterre et au Pays de Galles, n° 17619002</small>
 </div></footer>
 
@@ -190,15 +201,18 @@ button{font:inherit;cursor:pointer}
 <script>
 /* ---- À modifier --------------------------------------------------- */
 const CLIENT = '';                 // ex. 'Société Dupont' affiche « Préparé pour Société Dupont »
-const EMAIL  = 'hello@kanam.dev';  // destinataire du contrat signé et des modifications
-const DOCS = [                     // déposer les PDF dans /chauffeurs/documents
-  { file:'documents/contrat.pdf',          name:'Kanam-Contrat.pdf',                    label:'Contrat' },
-  { file:'documents/tarifs.pdf',           name:'Kanam-Tarifs.pdf',                     label:'Tarifs' },
-  { file:'documents/fonctionnalites.pdf',  name:'Kanam-Fonctionnalites.pdf',             label:'Fonctionnalités' },
-  { file:'documents/operations.pdf',       name:'Kanam-Preparation-operationnelle.pdf',  label:'Préparation opérationnelle' },
-  { file:'documents/marketing.pdf',        name:'Kanam-Plan-marketing.pdf',              label:'Plan marketing' }
+const EMAIL  = 'solutions@kanam.dev';
+const GDOC = 'https://docs.google.com/document/d/1W49ASoVm7qf-L8VsTDJDACjL3y6D4ju1/edit';
+const GDOC_PREVIEW = 'https://docs.google.com/document/d/1W49ASoVm7qf-L8VsTDJDACjL3y6D4ju1/preview';
+const DOCS = [
+  { type:'gdoc', file:GDOC, preview:GDOC_PREVIEW, name:'Convention (brouillon)', label:'Contrat' },
+  { file:'documents/Plateforme-Dakar-Etapes-et-Tarifs.pdf', name:'Plateforme-Dakar-Etapes-et-Tarifs.pdf', label:'Tarifs' },
+  { file:'documents/Kanam-presentation-produit.pdf', name:'Kanam-presentation-produit.pdf', label:'Fonctionnalités' },
+  { file:'documents/Kanam-plan-exploitation-lancement.pdf', name:'Kanam-plan-exploitation-lancement.pdf', label:'Préparation opérationnelle' },
+  { file:'documents/Jom-Nova-Seva-brand-mockups.pdf', name:'Jom-Nova-Seva-brand-mockups.pdf', label:'Nom du service' },
+  { file:'documents/Plan-marketing-Kanam.pdf', name:'Plan-marketing-Kanam.pdf', label:'Plan de lancement et marketing' }
 ];
-const NEXT = ['Ce que ça coûte','Ce que vous obtenez','Prêt pour le premier jour','Faire connaître le projet','Nous contacter'];
+const NEXT = ['Prix de la plateforme','Plateforme et fonctionnalités','Préparation opérationnelle','Nommer le service','Plan de lancement et marketing','Nous contacter'];
 const COPY = 'Appuyez pour copier';
 const COPIED = 'Copié';
 const PAGES = n => n + (n > 1 ? ' pages' : ' page');
@@ -214,12 +228,13 @@ const spy = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ c
 secs.forEach(s=>spy.observe(s));
 
 document.querySelectorAll('.next-row').forEach((row,i)=>{
-  const target = i<4 ? '#s'+(i+2) : '#contact';
+  const target = i < secs.length - 1 ? '#s'+(i+2) : '#contact';
   row.innerHTML = '<a class="next" href="'+target+'">Suivant · '+NEXT[i]+'<span class="a" aria-hidden="true">→</span></a>';
 });
 
 document.querySelectorAll('[data-copy]').forEach(b=>{
   b.textContent = EMAIL;
+  if (b.tagName === 'A') b.href = 'mailto:'+EMAIL;
   const hint = b.parentElement.querySelector('.hint') || b.nextElementSibling;
   hint.textContent = COPY;
   b.addEventListener('click',()=>{
@@ -257,9 +272,20 @@ async function drawSheet(pdf,sheet){
   sheet.appendChild(c);
 }
 
+function src(d){ return d.type === 'gdoc' ? d.file : encodeURI(d.file); }
+
 async function load(box,i){
   const d = DOCS[i], rec = store[i] = {pdf:null};
   const tools = document.querySelector('[data-tools="'+i+'"]');
+  if(d.type === 'gdoc'){
+    rec.gdoc = true;
+    box.innerHTML =
+      '<div class="pages has-frame"><div class="sheet frame"><iframe title="'+d.label+'" src="'+d.preview+'" loading="lazy"></iframe></div></div>'+
+      '<div class="fade"><button class="read" type="button" aria-haspopup="dialog">Lire en grand<small> · brouillon</small></button></div>';
+    box.querySelector('.read').addEventListener('click',e=>openDoc(i,e.currentTarget));
+    tools.querySelector('[data-open-gdoc]').addEventListener('click',e=>{ e.preventDefault(); openDoc(i,e.currentTarget); });
+    return;
+  }
   box.innerHTML =
     '<div class="tag">Espace réservé · '+d.name+' sera affiché ici</div>'+
     '<div class="pages"></div>'+
@@ -267,7 +293,7 @@ async function load(box,i){
   const pages = box.querySelector('.pages'), read = box.querySelector('.read');
   read.addEventListener('click',()=>openDoc(i,read));
   try{
-    const pdf = await pdfjsLib.getDocument(d.file).promise;
+    const pdf = await pdfjsLib.getDocument({ url: src(d), disableRange: true, disableStream: true }).promise;
     rec.pdf = pdf;
     read.querySelector('small').textContent = ' · '+PAGES(pdf.numPages);
     const first = await pdf.getPage(1), v = first.getViewport({scale:1});
@@ -286,14 +312,30 @@ async function openDoc(i,opener){
   const d = DOCS[i], rec = store[i];
   current = i; lastOpener = opener;
   $('ov-title').textContent = d.label;
-  $('ov-count').textContent = rec.pdf ? PAGES(rec.pdf.numPages) : 'Espace réservé';
-  const dl = $('ov-dl'); dl.href = d.file; dl.download = d.name;
-  dl.setAttribute('aria-disabled', rec.ph ? 'true' : 'false');
-  const note = $('ov-note'); note.hidden = !rec.ph; note.textContent = d.name+' apparaîtra ici';
+  const dl = $('ov-dl');
   ovPages.innerHTML = ''; ov.hidden = false; ovBody.scrollTop = 0;
   document.body.style.overflow = 'hidden';
+  ov.classList.toggle('is-gdoc', !!rec.gdoc);
   try{ history.pushState({doc:i},''); pushed = true }catch(e){ pushed = false }
   $('ov-x').focus({preventScroll:true});
+  const note = $('ov-note');
+  if(rec.gdoc){
+    $('ov-count').textContent = 'Brouillon';
+    dl.textContent = 'Ouvrir dans Google Docs';
+    dl.href = d.file; dl.removeAttribute('download');
+    dl.setAttribute('aria-disabled','false');
+    dl.target = '_blank'; dl.rel = 'noopener';
+    note.hidden = false;
+    note.textContent = 'Pour commenter ou modifier, ouvrez Google Docs.';
+    ovPages.innerHTML = '<div class="ov-frame"><iframe title="'+d.label+'" src="'+d.preview+'"></iframe></div>';
+    return;
+  }
+  $('ov-count').textContent = rec.pdf ? PAGES(rec.pdf.numPages) : 'Espace réservé';
+  dl.textContent = 'Télécharger le PDF';
+  dl.href = src(d); dl.download = d.name;
+  dl.removeAttribute('target'); dl.removeAttribute('rel');
+  dl.setAttribute('aria-disabled', rec.ph ? 'true' : 'false');
+  note.hidden = !rec.ph; note.textContent = d.name+' apparaîtra ici';
   if(rec.ph){ skeleton(4).forEach(s=>ovPages.appendChild(s)); return; }
   if(ovIO) ovIO.disconnect();
   ovIO = new IntersectionObserver(es=>es.forEach(e=>{
@@ -313,6 +355,7 @@ function closeDoc(fromPop){
   if(ov.hidden) return;
   ov.hidden = true; current = -1;
   document.body.style.overflow = '';
+  ov.classList.remove('is-gdoc');
   if(ovIO) ovIO.disconnect();
   ovPages.innerHTML = '';
   const wasPushed = pushed; pushed = false;
@@ -326,9 +369,14 @@ addEventListener('keydown',e=>{ if(e.key==='Escape') closeDoc(false); });
 
 DOCS.forEach((d,i)=>{
   const tools = document.querySelector('[data-tools="'+i+'"]');
-  tools.innerHTML =
-    '<a class="btn solid dl" href="'+d.file+'" download="'+d.name+'">Télécharger le PDF</a>'+
-    '<a class="link open-tab" href="'+d.file+'" target="_blank" rel="noopener">Ouvrir dans un nouvel onglet</a>';
+  if(d.type === 'gdoc'){
+    tools.innerHTML =
+      '<button class="btn solid" type="button" data-open-gdoc>Ouvrir dans Google Docs</button>';
+  }else{
+    tools.innerHTML =
+      '<a class="btn solid dl" href="'+src(d)+'" download="'+d.name+'">Télécharger le PDF</a>'+
+      '<a class="link open-tab" href="'+src(d)+'" target="_blank" rel="noopener">Ouvrir dans un nouvel onglet</a>';
+  }
   load(document.querySelector('[data-doc="'+i+'"]'),i);
 });
 </script>
